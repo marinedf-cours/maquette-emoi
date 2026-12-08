@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>&amp;moi – Accueil · Maquette</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Carena';src:url('fonts/carena.otf') format('opentype');font-display:swap}
+body{margin:0;background:#fff}
+.bg-hero{background:#fff url('images/fond-accueil.png') center/cover no-repeat}
+.bg-sophro{background:#fff url('images/fond-sophro-01.png') center/cover no-repeat}
+.bg-home03{background:url('images/fond-accueil-03.png') center/contain no-repeat}
+.bg-contact{background:url('images/fond-contact.png') center/contain no-repeat}
+.bg-home01{background:url('images/fond-accueil-01.png') center/cover no-repeat}
+a{color:#4a3b34}a:hover{color:#8a6a4f}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+.btn{transition:transform .35s ease,box-shadow .35s ease,background-color .35s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px -12px rgba(59,46,40,.5);background-color:#d4ab82 !important}
+.btn.dk:hover{background-color:#5b4740 !important}
+.lnk{text-decoration:none !important;padding-bottom:4px;background:linear-gradient(#e0be9b,#e0be9b) 0 100%/28px 2px no-repeat;transition:background-size .45s ease}
+.lnk:hover{background-size:100% 2px}
+article img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}article:hover img{transform:scale(1.045)}
+.play{transition:transform .35s ease}.play:hover{transform:scale(1.1)}
+@media (prefers-reduced-motion:reduce){.in,.rv{animation:none}.btn,.lnk,.play,article img{transition:none}}
+.ft a{color:#eedacf;text-decoration:none;transition:color .3s ease}.ft a:hover{color:#e0be9b}
+.tag{position:absolute;top:14px;left:14px;background:rgba(251,247,243,.92);color:#4a3b34;font:500 11px/1 Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:7px 10px;border-radius:999px}
+</style>
+<style>html{scroll-behavior:smooth} img{max-width:100%}</style>
+</head>
+<body>
+<div style="font-family: Poppins, sans-serif; color: #4a3b34; font-weight: 300; font-size: 16px; line-height: 1.7; background: #fff">
+
+<!-- EN-TÊTE -->
+<header style="background: #fff; border-bottom: 1px solid #eedacf">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" aria-label="&amp;moi – accueil"><img src="images/logo-moi.png" alt="&amp;moi – Élodie Creuse, sophrologue" style="height: 58px; width: auto; display: block; margin: -6px 0"></a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 14px; font-weight: 400">
+<a href="index.html" style="text-decoration: none; border-bottom: 1px solid #e0be9b; padding-bottom: 3px">Accueil</a>
+<a href="conferences-interventions.html" style="text-decoration: none">Conférences &amp; interventions</a>
+<a href="la-collection-moi.html" style="text-decoration: none">La collection &amp;moi</a>
+<a href="a-propos.html" style="text-decoration: none">À propos</a>
+<a href="medias.html" style="text-decoration: none">Médias</a>
+<a href="blog.html" style="text-decoration: none">Blog</a>
+<a href="contact.html" class="btn" style="text-decoration: none; background: #e0be9b; color: #3b2e28; padding: 11px 22px; border-radius: 999px; font-weight: 500">Me contacter</a>
+</nav>
+</div>
+</header>
+
+<!-- 01 BANDEAU -->
+<section class="bg-hero">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: center">
+<div class="in" style="position: relative">
+<img src="images/elodie-creuse-portrait.jpg" alt="Élodie Creuse, sophrologue certifiée RNCP à Nice" style="position: relative; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 40% 30%; border-radius: 280px 280px 24px 24px; display: block">
+</div>
+<div class="in" style="animation-delay: .2s">
+<h1 style="margin: 0; font-weight: 400">
+<span style="display: block; font-family: Carena, serif; font-size: 68px; line-height: 1.05; color: #3b2e28">Élodie Creuse</span>
+<span style="display: block; margin-top: 16px; font-family: Poppins, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #8a6a4f; line-height: 1.6">Sophrologue certifiée RNCP à Nice et à distance · Conférencière · Formatrice</span>
+</h1>
+<p style="margin: 14px 0 0; font-size: 14px; color: #6b5a52">Prévention santé · Conscience de soi · Santé physique, mentale et émotionnelle</p>
+<div style="width: 64px; height: 2px; background: #e0be9b; margin: 32px 0"></div>
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 38px; line-height: 1.2; color: #3b2e28">Revenir à soi, pour mieux avancer.</h2>
+<p style="margin: 24px 0 8px; font-weight: 500; font-size: 17px">Et si on n’attendait pas ?</p>
+<p style="margin: 0; max-width: 540px">Et si nous apprenions à nous écouter avant d’être contraints de nous arrêter ? Par mes conférences, mes ateliers, mes accompagnements sur mesure et mes séances de sophrologie audio, je transmets des repères et des pratiques pour prendre soin, au quotidien, de sa santé physique, mentale et émotionnelle.</p>
+<a href="a-propos.html" class="btn" style="display: inline-block; margin-top: 32px; background: #e0be9b; color: #3b2e28; padding: 14px 30px; border-radius: 999px; font-weight: 500; text-decoration: none">Découvrir mon approche</a>
+</div>
+</div>
+</section>
+
+<!-- 02 TROIS ENCARTS -->
+<section class="bg-sophro" style="padding: 88px 32px">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px">
+
+<article class="rv" style="background: #fbf7f3; border: 1px solid #eedacf; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative"><img src="images/conference-micro.jpg" alt="Élodie Creuse lors d’une conférence sur la prévention santé" style="width: 100%; height: 230px; object-fit: cover; object-position: 50% 22%; display: block"><span class="tag">Visuel provisoire</span></div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 28px; line-height: 1.2; color: #3b2e28">Conférences &amp; interventions</h2>
+<p style="margin: 0; font-weight: 500; color: #8a6a4f">Sensibiliser, transmettre, faire évoluer les regards.</p>
+<p style="margin: 0; font-size: 15px; flex-grow: 1">Entreprises, associations, institutions, acteurs de santé : je conçois des conférences, des ateliers de sophrologie et des formations autour de la prévention santé et de l’écoute de soi. Des temps pour transmettre, susciter des prises de conscience et donner à chacun les moyens de devenir acteur de son équilibre.</p>
+<a href="conferences-interventions.html" class="lnk" style="align-self: flex-start; margin-top: 12px; font-weight: 500; font-size: 15px; text-underline-offset: 6px; text-decoration-color: #e0be9b">Découvrir les interventions →</a>
+</div>
+</article>
+
+<article class="rv" style="background: #fbf7f3; border: 1px solid #eedacf; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative"><img src="images/casque-audio.jpg" alt="Collection Signature &amp;moi, séances de sophrologie audio" style="width: 100%; height: 230px; object-fit: cover; display: block"><span class="tag">Visuel provisoire</span></div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 28px; line-height: 1.2; color: #3b2e28">La collection &amp;moi</h2>
+<p style="margin: 0; font-weight: 500; color: #8a6a4f">Des expériences audio pour apprendre à s’écouter vraiment.</p>
+<p style="margin: 0; font-size: 15px; flex-grow: 1">Première de la collection, la Collection Signature &amp;moi réunit sept séances de sophrologie audio, à écouter en ligne et à votre rythme. Une invitation à ralentir, à mieux comprendre ce que vous ressentez et à vous accorder la place dont vous avez besoin.</p>
+<a href="la-collection-moi.html" class="lnk" style="align-self: flex-start; margin-top: 12px; font-weight: 500; font-size: 15px; text-underline-offset: 6px; text-decoration-color: #e0be9b">Découvrir la collection →</a>
+</div>
+</article>
+
+<article class="rv" style="background: #fbf7f3; border: 1px solid #eedacf; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative"><img src="images/reflexion-carnet.jpg" alt="Élodie Creuse, fondatrice de &amp;moi, en moment de réflexion" style="width: 100%; height: 230px; object-fit: cover; object-position: 25% 35%; display: block"><span class="tag">Visuel provisoire</span></div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 28px; line-height: 1.2; color: #3b2e28">Mon approche</h2>
+<p style="margin: 0; font-weight: 500; color: #8a6a4f">La prévention commence par la conscience de soi.</p>
+<p style="margin: 0; font-size: 15px; flex-grow: 1">Mon approche est née de la rencontre entre mon parcours personnel, mes formations et mon expérience de terrain. Les méthodes que je transmets, je les ai d’abord expérimentées moi-même. Une conviction les relie : mieux se connaître, comprendre ses émotions et mobiliser ses ressources, c’est déjà prendre soin de soi.</p>
+<a href="a-propos.html" class="lnk" style="align-self: flex-start; margin-top: 12px; font-weight: 500; font-size: 15px; text-underline-offset: 6px; text-decoration-color: #e0be9b">Lire mon parcours →</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- OPTION : BANDEAU COLLECTION + VIDÉO MANIFESTE -->
+<section class="bg-home03" style="padding: 96px 32px">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 56px; align-items: center">
+<div>
+<p style="margin: 0 0 16px; font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: #8a6a4f">Nouveau · Option à valider</p>
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 44px; line-height: 1.15; color: #3b2e28">Collection Signature &amp;moi</h2>
+<p style="margin: 20px 0 0; font-size: 18px; font-style: italic">Et si on n’attendait pas d’aller mal pour prendre soin de soi ?</p>
+<p style="margin: 16px 0 0; max-width: 480px">Sept séances guidées, de « S’arrêter » à « Choisir de prendre soin de soi », pour faire de votre bien-être une attention du quotidien.</p>
+<a href="la-collection-moi.html" class="btn" style="display: inline-block; margin-top: 28px; background: #e0be9b; color: #3b2e28; padding: 14px 30px; border-radius: 999px; font-weight: 500; text-decoration: none">Découvrir la collection</a>
+</div>
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 24px; background: #e1d7d6; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<img src="images/table-vue-mer.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<button type="button" class="play" aria-label="Lire la vidéo manifeste" style="position: relative; width: 76px; height: 76px; border-radius: 50%; border: 0; background: #fbf7f3; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#3b2e28"></path></svg></button>
+<span class="tag">Vidéo manifeste · livraison ~18 déc.</span>
+</div>
+</div>
+</section>
+
+<!-- 03 APPEL À CONTACT -->
+<section class="bg-contact" style="padding: 104px 32px; text-align: center; border-top: 1px solid #eedacf">
+<div style="max-width: 760px; margin: 0 auto">
+<img src="images/visage-moi.png" alt="" aria-hidden="true" style="width: 84px; height: auto; display: block; margin: 0 auto 20px">
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 42px; line-height: 1.2; color: #3b2e28">Un projet, une conférence, une intervention ?</h2>
+<p style="margin: 24px 0 0">Vous souhaitez sensibiliser votre public à la prévention santé, ouvrir une réflexion ou proposer une expérience adaptée à vos besoins ? Échangeons pour imaginer ensemble une intervention qui a du sens, en accord avec votre public et vos objectifs.</p>
+<p style="margin: 16px 0 0; font-style: italic">Vous cherchez un accompagnement individuel, à Nice ou à distance ? Écrivez-moi également.</p>
+<a href="contact.html" class="btn dk" style="display: inline-block; margin-top: 32px; background: #3b2e28; color: #fbf7f3; padding: 15px 32px; border-radius: 999px; font-weight: 500; text-decoration: none">Parlons de votre projet</a>
+</div>
+</section>
+
+<!-- 04 MÉDIAS -->
+<section style="padding: 88px 32px; border-bottom: 1px solid #eedacf">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="display: flex; align-items: center; gap: 28px; max-width: 560px">
+<img src="images/interview-studio.jpg" alt="Élodie Creuse en studio lors d’une interview" style="width: 120px; height: 120px; object-fit: cover; border-radius: 50%; flex-shrink: 0">
+<div>
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 34px; color: #3b2e28">&amp;moi dans les médias</h2>
+<p style="margin: 12px 0 0; font-size: 15px">Interviews et prises de parole autour de la prévention santé et de l’écoute de soi.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; font-size: 20px; font-weight: 500; color: #6b5a52">
+<span>ICI Azur</span><span>France 5</span><span>Les Entre Nous</span>
+</div>
+<a href="medias.html" class="lnk" style="font-weight: 500; font-size: 15px; text-underline-offset: 6px; text-decoration-color: #e0be9b">Découvrir les médias →</a>
+</div>
+</section>
+
+<!-- 05 BLOG -->
+<section class="bg-home01" style="padding: 88px 32px">
+<div style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<div>
+<h2 class="rv" style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 42px; color: #3b2e28">Regards sur la prévention</h2>
+<p style="margin: 8px 0 0; font-weight: 500; color: #8a6a4f">Des réflexions pour mieux comprendre et prendre soin de soi.</p>
+</div>
+<a href="blog.html" class="lnk" style="font-weight: 500; font-size: 15px; text-underline-offset: 6px; text-decoration-color: #e0be9b">Découvrir les articles →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px">
+<article class="rv" style="display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; overflow: hidden; border-radius: 20px"><img src="images/carnet-cafe.jpg" alt="" style="width: 100%; height: 200px; object-fit: cover; border-radius: 20px; display: block"><span class="tag">Exemple</span></div>
+<span style="align-self: flex-start; background: #eed4c6; font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 999px">Comprendre sa santé</span>
+<h3 style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 23px; line-height: 1.3; color: #3b2e28">Le stress : un mécanisme utile… à apprivoiser</h3>
+<a href="#" class="lnk" style="align-self: flex-start; font-size: 14px; font-weight: 500; text-underline-offset: 6px; text-decoration-color: #e0be9b">Lire l’article →</a>
+</article>
+<article class="rv" style="display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; overflow: hidden; border-radius: 20px"><img src="images/carnet-the.jpg" alt="" style="width: 100%; height: 200px; object-fit: cover; border-radius: 20px; display: block"><span class="tag">Exemple</span></div>
+<span style="align-self: flex-start; background: #e1d7d6; font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 999px">Émotions &amp; connaissance de soi</span>
+<h3 style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 23px; line-height: 1.3; color: #3b2e28">Écouter ses émotions : et si c’était une ressource ?</h3>
+<a href="#" class="lnk" style="align-self: flex-start; font-size: 14px; font-weight: 500; text-underline-offset: 6px; text-decoration-color: #e0be9b">Lire l’article →</a>
+</article>
+<article class="rv" style="display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; overflow: hidden; border-radius: 20px"><img src="images/atelier-groupe.jpg" alt="" style="width: 100%; height: 200px; object-fit: cover; object-position: 50% 30%; border-radius: 20px; display: block"><span class="tag">Exemple</span></div>
+<span style="align-self: flex-start; background: #d1d0be; font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 999px">Prévenir l’épuisement</span>
+<h3 style="margin: 0; font-family: Carena, serif; font-weight: 400; font-size: 23px; line-height: 1.3; color: #3b2e28">Proches aidants : comment préserver son équilibre ?</h3>
+<a href="#" class="lnk" style="align-self: flex-start; font-size: 14px; font-weight: 500; text-underline-offset: 6px; text-decoration-color: #e0be9b">Lire l’article →</a>
+</article>
+</div>
+</div>
+</section>
+
+<!-- 06 INSTAGRAM -->
+<section style="padding: 0 32px 88px">
+<div style="max-width: 1240px; margin: 0 auto">
+<p style="margin: 0 0 20px; text-align: center; font-weight: 500">Suivre &amp;moi sur Instagram · <a href="#">@elodie_creuse</a></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
+<img src="images/instagram-1.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block">
+<img src="images/instagram-2.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block">
+<img src="images/instagram-3.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block">
+<img src="images/instagram-4.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block">
+<img src="images/instagram-5.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block">
+<img src="images/instagram-6.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block">
+</div>
+<p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: #6b5a52">Emplacement du flux Instagram (6 dernières publications et reels)</p>
+</div>
+</section>
+
+<!-- PIED DE PAGE -->
+<footer class="ft" style="background: #3b2e28; color: #eedacf; padding: 80px 32px 32px; font-size: 14px">
+<div style="max-width: 1240px; margin: 0 auto">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<p style="margin: 0; font-family: Carena, serif; font-size: 32px; line-height: 1.3; color: #eedacf">Prendre soin de soi ne devrait pas attendre.<br>Parlons-en.</p>
+<a href="contact.html" class="btn" style="display: inline-block; background: #eedacf; color: #3b2e28; padding: 15px 32px; border-radius: 999px; font-weight: 500; font-size: 15px">Me contacter</a>
+</div>
+
+<div style="height: 1px; background: rgba(238, 218, 207, 0.22); margin: 56px 0"></div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px">
+<div>
+<img src="images/logo-moi.png" alt="&amp;moi – Élodie Creuse, sophrologue" style="height: 110px; width: auto; display: block; margin: -30px 0 -22px -32px">
+<p style="margin: 0; color: #c9b5a6; line-height: 1.6">Sophrologue certifiée RNCP<br>Conférencière · Formatrice</p>
+</div>
+<nav aria-label="Pied de page">
+<p style="margin: 0 0 16px; font-weight: 500; color: #eedacf">&amp;moi Sophrologie</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<a href="conferences-interventions.html">Conférences &amp; interventions</a>
+<a href="la-collection-moi.html">La collection &amp;moi</a>
+<a href="a-propos.html">À propos</a>
+<a href="medias.html">Médias</a>
+<a href="blog.html">Blog</a>
+</div>
+</nav>
+<div>
+<p style="margin: 0 0 16px; font-weight: 500; color: #eedacf">Suivre &amp;moi</p>
+<a href="#" aria-label="Instagram @elodie_creuse" style="display: inline-flex; align-items: center; gap: 12px">
+<span style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(238, 218, 207, 0.4); display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#eedacf" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="#eedacf"></circle></svg></span>
+<span>@elodie_creuse</span>
+</a>
+<p style="margin: 28px 0 8px; font-weight: 500; color: #eedacf">Espace client</p>
+<a href="#" class="lnk">Accéder à mes contenus →</a>
+</div>
+</div>
+
+<div style="height: 1px; background: rgba(238, 218, 207, 0.22); margin: 56px 0 24px"></div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; font-size: 13px; color: #c9b5a6">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px">
+<span>© 2026 &amp;moi – Élodie Creuse</span>
+<a href="#">Mentions légales</a>
+<a href="#">CGV</a>
+<a href="#">Politique de confidentialité</a>
+<a href="#">Gestion des cookies</a>
+</div>
+<span>Site créé par l’agence <a href="https://ebene-communication.fr" style="font-weight: 500; color: #eedacf">ébène.</a></span>
+</div>
+
+</div>
+</footer>
+
+</div>
+</body>
+</html>
